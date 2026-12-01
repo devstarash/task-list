@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Список задач</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="workspace">
+    <div class="task-panel">
+      <div class="list-header">
+        <h1>Список задач</h1>
+        <button class="create-button" type="button">
+          <img src="images/plus.svg" alt="">
+          Создать
+        </button>
+      </div>
+
+      <ul class="task-list" id="taskList"></ul>
+      <p class="empty-message" id="emptyMessage" hidden>Задач пока нет.</p>
+    </div>
+
+    <div class="card-column">
+      <form class="task-card" id="editor" hidden>
+        <h2>Карточка задачи</h2>
+        <label class="field-label" for="description">Задача</label>
+        <input class="text-input" id="description" name="description" type="text"
+               placeholder="Описание задачи" required>
+
+        <label class="priority-option">
+          <input class="checkbox" type="checkbox" name="priority">
+          Высокий приоритет
+          <img src="images/priority.svg" alt="">
+        </label>
+
+        <div class="card-actions">
+          <button class="save-button" type="submit">Сохранить</button>
+          <button class="cancel-button" type="button">Отменить</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="taskContent" hidden>
+    <label class="task-label">
+      <input class="checkbox" type="checkbox">
+      <img class="priority-icon" src="images/priority.svg" alt="Высокий приоритет" hidden>
+      <span class="task-title"></span>
+    </label>
+    <button class="icon-button edit-button" type="button" title="Редактировать">
+      <img src="images/pencil.svg" alt="Редактировать">
+    </button>
+    <button class="icon-button delete-button" type="button" title="Удалить">
+      <img src="images/trash.svg" alt="Удалить">
+    </button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
